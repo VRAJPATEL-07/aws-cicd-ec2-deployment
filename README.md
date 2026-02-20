@@ -34,7 +34,8 @@ Architecture Diagram:
 
 ---
 
-## 🧱 Project Structure
+## Project Structure
+
 
 aws-cicd-ec2-deployment/
 │
@@ -153,3 +154,4 @@ After testing:
 
 Vraj Patel  
 GitHub: https://github.com/VRAJPATEL-07
+
